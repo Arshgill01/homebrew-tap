@@ -4,7 +4,7 @@ cask "clipboarditem" do
 
   url "https://github.com/Arshgill01/ClipboardItem/releases/download/v#{version}/ClipboardItem-#{version}.zip"
   name "ClipboardItem"
-  desc "Private, keyboard-first clipboard history for macOS"
+  desc "Private, keyboard-first clipboard history"
   homepage "https://github.com/Arshgill01/ClipboardItem"
 
   livecheck do
@@ -13,7 +13,7 @@ cask "clipboarditem" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "ClipboardItem.app"
 
